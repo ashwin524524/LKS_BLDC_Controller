@@ -1,0 +1,57 @@
+PCB placement completed, 2026-10-25
+
+Outline: 45.790001 x 43.24948 mm. User approved extending length by 5 mm;
+rectangle is now (100.209999,91.75052) to (146,135).
+
+Power/current sense:
+- R16/R17 moved out of the inter-MOSFET gap to below the low-side devices.
+  Positive shunt terminal faces the low-side source; negative terminal faces
+  the lower return area. Routing must provide broad source/shunt/return copper.
+- R18/R19 and R20/R21 form matched input pairs directly above the MCU.
+- C10/C11 now lie between their resistor pairs and the MCU current inputs.
+  Route independent Kelvin pairs from each shunt's actual pad to its resistor
+  pair, with no switching current in the sense return. Keep differential
+  capacitor-to-MCU traces short and avoid phase/gate switching copper.
+
+MCU and bypassing:
+- U3 moved/rotated into the lower quiet area. C6 is next to AVDD/ground;
+  C5 is next to VCCLDO/ground.
+- Added C12 at VCC/ground, since this gate-driver supply pin is on the
+  opposite edge from VCCLDO. C5/C6/C12 use Murata GRM188R71E105KA12D,
+  1uF 25V X7R 0603, LCSC C86020. Schematic and BOM updated.
+- Exposed-pad thermal vias now use 0.3 mm drills / 0.6 mm pads, matching the
+  existing minimum hole rule, in a project-local QFN footprint. All 16 thermal
+  vias retain net 41 / battery negative. No design rules were relaxed.
+- Added six local ground vias and short ground stubs at MCU ground pins and
+  bypass returns. Refilled the B.Cu return plane. Ground pads/vias have no
+  remaining disconnected or starved-thermal findings.
+- C2/C3/C4 are beside the MCU driver edge, in the order matching driver
+  channels, with room for paired VB/VS routes during routing.
+
+Other placement cleanup:
+- Repacked the buck components into the lower-left area to remove collisions.
+- Moved D3 to the front side, clear of the back-mounted C1 body.
+- Shifted T2 0.2 mm inward to satisfy copper-to-edge clearance. Motor connector,
+  signal connector and all six MOSFET positions were retained.
+- Removed obsolete lower-board tracks/vias after relocation and two unused
+  zone outlines outside the board. Upper power-stage copper was retained.
+- Refreshed legacy resistor footprint graphics/models without changing their
+  pad positions or sizes; corrected pad orientations and reference placement.
+- Synchronized schematic part metadata into PCB footprints.
+
+Validation:
+KiCad 10.0.4, saved board after zone refill:
+- ERC: 0 errors / 0 warnings.
+- Schematic parity: 0 issues.
+- No pad shorts, clearance violations, courtyard overlaps, edge-clearance
+  violations, drill violations, silkscreen violations, missing libraries or
+  footprint-library mismatches.
+- Remaining DRC: 13 dangling track ends, plus 73 unconnected items, all part
+  of the unfinished routing. This is placement complete, not fabrication ready.
+- Full report: layout/placement_drc.json.
+- Preview: layout/placement_top.png, layout/placement_bottom.png.
+
+Next routing priorities: broad low-side/shunt/return power paths, Kelvin
+sense pairs and filters, short MCU supply/ground loops, paired bootstrap
+VB/VS traces, gate-driver traces and interface wiring. Refill zones and
+run final DRC after routing; preserve the quiet analog return area.

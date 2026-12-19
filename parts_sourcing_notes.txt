@@ -1,0 +1,68 @@
+ESC LCSC sourcing review — 2026-10-25
+
+Scope and files
+Reviewed the 47 non-power schematic references across the root, PWR&MOS and
+supply sheets. This includes 45 fitted parts (21 unique LCSC part numbers),
+plus T1/T2 which are PCB wire-connection footprints, not discrete components.
+esc_lcsc_bom.csv lists every reference and includes part links, packages and
+compatibility notes. lcsc_import_1_board.csv has 20 order lines / 39 fitted
+parts, excluding the six already-purchased IRLZ44N MOSFETs and the PCB features.
+It includes recommended C1, whose footprint must change before fabrication.
+No schematic, PCB or library files were edited by this sourcing pass.
+
+Quantities and availability
+Quantities are per assembled board and do not include spares. LCSC may round
+up to minimum quantities and pack multiples (e.g. ordinary resistors commonly
+100, and U3212/J1/C1 commonly 5 in retrieved listings). Check the cart before
+payment. No order was placed and no parts were added to a cart.
+Listings/datasheets were checked through LCSC; returned pages may be cached.
+This is not a live stock reservation or a quotation. In particular, the exact
+MCU C19193083 page could not be fetched, although its user-provided LCSC link
+and indexed LCSC datasheet identify the requested device. Confirm it manually
+at checkout. C132170 and C86020 specifications were accessible but no current
+offer/stock was exposed; these are marked stock unconfirmed, not out of stock.
+
+New selections
+R1-R6: UNI-ROYAL 1206W4F100JT5E / C17903, 10Ohm 1% 0.25W 1206.
+J1: HanElectricity 2541FV-2x5P / C18723056, straight THT 2x5 female socket,
+2.54mm pin pitch and row pitch. Main listing explicitly identifies Through Hole.
+C261072 is a superficially similar 2x5 socket but is SMD; do not order it for
+this footprint. Confirm the housing envelope from the vendor drawing.
+Q1-Q6: Infineon IRLZ44NPBF / C38774 is an LCSC reference for the purchased
+IRLZ44N type (TO-220AB, G-D-S). Existing purchases remain intended for assembly.
+This is not an assertion about the brand/provenance of the parts already owned.
+
+C1 selection and required layout work
+Recommend SAMYOUNG NXH50V1000M16*25 LO / C3002424: 1000uF, 50V, low-impedance,
+105C, nominal D16xL25mm and 7.5mm pitch. Manufacturer NXH datasheet lists
+3.01A ripple at 100kHz and 21mOhm impedance at 100kHz/20C for this size/value.
+Ripple current and impedance depend on frequency and temperature.
+The existing schematic still has placeholder Value C and an unpolarized symbol;
+existing C1 footprint has 5mm pitch and an approximately D12.5xL25mm laid-down
+can envelope. The recommended part is NOT a drop-in fit. In the next layout
+pass, assign a polarized C1 symbol (pin 1 positive), revise the footprint to
+7.5mm pitch with the full D16mm body/lead-bend envelope, and recheck clearance.
+Keep leads short and secure the horizontal can mechanically.
+For comparison C88721 (Rubycon 50PX1000MEFC12.5X25) matches nominal P5mm and
+D12.5xL25mm, but is a general-purpose PX part; it was not selected as an
+unqualified low-impedance/high-ripple substitute for this motor-drive DC link.
+The preferred C1 is a candidate for 24V tests, not proof of the ESC's 40A
+capability. Validate bus ripple and temperature; extra parallel capacitance may
+be needed. A 50V capacitor and 55V MOSFETs do not establish a 50V bus rating.
+
+Board and external assembly scope
+T1's three large copper pads are direct motor-wire landings. T2 is a battery
+wire landing footprint. No purchasable connector with those exact custom lands
+was implied, so no arbitrary screw terminal or XT connector was substituted.
+Battery/motor wire, off-board plugs, solder, MOSFET cooling/insulators and
+programmer are external assembly items and are not specified by the schematic.
+Any common MOSFET heatsink arrangement must account for live drain tabs.
+
+Key source links (all other product links are in the BOM)
+https://www.lcsc.com/product-detail/C3002424.html
+https://datasheet.lcsc.com/datasheet/pdf/4e63aaf53392a7849b9e20930dd8fbb4.pdf?productCode=C3002424
+https://www.lcsc.com/product-detail/C18723056.html
+https://www.lcsc.com/product-detail/C17903.html
+https://www.lcsc.com/product-detail/C38774.html
+https://www.lcsc.com/product-detail/C19193083.html
+https://lcsc.com/datasheet/lcsc_datasheet_2412101432_LINKOSEMI-LKS32MC034SF6Q8_C19193083.pdf

@@ -4211,14 +4211,15 @@
 			(font
 				(size 1.27 1.27))
 			(justify left)))
-	(property "Value" ""
+	(property "Value" "Battery input"
 		(at 236.22 51.435 0)
 		(show_name no)
 		(do_not_autoplace no)
 		(effects
 			(font
 				(size 1.27 1.27))
-			(justify left)))
+			(justify left))
+		(hide yes))
 	(property "Footprint" "Custom_footprints:Battery_Wire_Pads_P10mm"
 		(at 234.95 45.72 0)
 		(hide yes)
@@ -4756,14 +4757,15 @@
 			(font
 				(size 1.27 1.27))
 			(justify left)))
-	(property "Value" ""
+	(property "Value" "Motor phases"
 		(at 227.33 107.95 0)
 		(show_name no)
 		(do_not_autoplace no)
 		(effects
 			(font
 				(size 1.27 1.27))
-			(justify left)))
+			(justify left))
+		(hide yes))
 	(property "Footprint" "Custom_footprints:ABC_Terminal"
 		(at 229.87 106.68 0)
 		(hide yes)

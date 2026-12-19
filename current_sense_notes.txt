@@ -58,3 +58,7 @@ https://www.lcsc.com/product-detail/C19193083.html
 https://www.lcsc.com/product-detail/C2903470.html
 https://www.lcsc.com/product-detail/C22775.html
 https://www.lcsc.com/product-detail/C3909020.html
+
+Placement update: C10/C11 are now on-board near U3; the staging coordinates
+above are superseded. C5/C6/C12 bypasses and the final layout are documented
+in pcb_placement_notes.txt. Routing is still incomplete.

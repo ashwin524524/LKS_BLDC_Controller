@@ -831,7 +831,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Footprint" "Package_DFN_QFN:QFN-40-1EP_5x5mm_P0.4mm_EP3.6x3.6mm_ThermalVias"
+	(property "Footprint" "Custom_footprints:QFN40_5x5_EP3.6_ThermalVias_0.3mm"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
