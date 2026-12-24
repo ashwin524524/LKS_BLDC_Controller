@@ -378,7 +378,7 @@
 						(font
 							(size 1.27 1.27))))))
 		(embedded_fonts no))
-	(symbol "Custom:LKS32MC034SF6Q8"
+	(symbol "Custom:LKS32MC034SF6Q8B"
 	(exclude_from_sim no)
 	(in_bom yes)
 	(on_board yes)
@@ -391,7 +391,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Value" "LKS32MC034SF6Q8"
+	(property "Value" "LKS32MC034SF6Q8B"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -406,7 +406,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Datasheet" "https://www.lcsc.com/datasheet/C19193083.pdf"
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C5279062.pdf"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -422,7 +422,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(symbol "LKS32MC034SF6Q8_1_0"
+	(symbol "LKS32MC034SF6Q8B_1_0"
 		(rectangle
 			(start -58.42 25.4)
 			(end 50.8 -27.94)
@@ -534,7 +534,7 @@
 		(pin bidirectional line
 			(at -66.04 2.54 0)
 			(length 7.62)
-			(name "HALL_IN0/UART0_RXD/SPI_CS/SCL/TIM1_CH0/ADC_CH1/CMP0_IP0/P0.4"
+			(name "HALL_IN0/UART0_RXD/SPI_CS/SCL/TIM1_CH0/ADC_CH1/CMP0_IP2/P0.4"
 				(effects
 					(font
 						(size 1.27 1.27))))
@@ -556,7 +556,7 @@
 		(pin bidirectional line
 			(at -66.04 -2.54 0)
 			(length 7.62)
-			(name "HALL_IN2/ADC_CH3/CMP0_IP2/P0.6"
+			(name "HALL_IN2/ADC_CH3/CMP0_IP0/P0.6"
 				(effects
 					(font
 						(size 1.27 1.27))))
@@ -589,7 +589,7 @@
 		(pin bidirectional line
 			(at -66.04 -10.16 0)
 			(length 7.62)
-			(name "UART0_RXD/SPI_DO/SDA/TIM0_CH1/P0.9"
+			(name "UART0_RXD/SPI_DO/SDA/TIM0_CH1/ADC_CH6/P0.9"
 				(effects
 					(font
 						(size 1.27 1.27))))
@@ -875,7 +875,7 @@
 		(pin bidirectional line
 			(at 58.42 -25.4 180)
 			(length 7.62)
-			(name "HALL_IN1/CMP1_IP2/P1.6"
+			(name "HALL_IN1/ADC_CH7/CMP1_IP2/P1.6"
 				(effects
 					(font
 						(size 1.27 1.27))))
@@ -1337,7 +1337,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 91.44) (xy 73.66 91.44)
+			(xy 41.91 91.44) (xy 53.34 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2371,7 +2371,7 @@
 			(font
 				(size 1 1)))))
 	(symbol
-	(lib_id "Custom:LKS32MC034SF6Q8")
+	(lib_id "Custom:LKS32MC034SF6Q8B")
 	(at 111.76 124.46 0)
 	(unit 1)
 	(body_style 1)
@@ -2389,7 +2389,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Value" "LKS32MC034SF6Q8"
+	(property "Value" "LKS32MC034SF6Q8B"
 		(at 107.95 97.79 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -2404,7 +2404,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Datasheet" "https://www.lcsc.com/datasheet/C19193083.pdf"
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C5279062.pdf"
 		(at 111.76 124.46 0)
 		(hide yes)
 		(show_name no)
@@ -2507,13 +2507,13 @@
 			(path "/3332873d-56aa-4624-82e2-fbafcb47101e"
 				(reference "U3")
 				(unit 1))))
-	(property "MPN" "LKS32MC034SF6Q8"
+	(property "MPN" "LKS32MC034SF6Q8B"
 		(at 0 0 0)
 		(hide yes)
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "LCSC" "C19193083"
+	(property "LCSC" "C5279062"
 		(at 0 0 0)
 		(hide yes)
 		(effects
@@ -3663,4 +3663,117 @@
 			(size 1 1))
 		(justify left))
 	(uuid "3c7663e9-33a6-42b5-b6e0-2d6fd872c55d"))
+
+(symbol
+	(lib_id "Device:C_Small")
+	(at 53.34 95.25 0)
+	(unit 1)
+	(body_style 1)
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(in_pos_files yes)
+	(dnp no)
+	(fields_autoplaced yes)
+	(uuid "5c7751c4-7903-46bc-ac5d-5ad3fd2750a1")
+	(property "Reference" "C13"
+		(at 55.88 93.98 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left)))
+	(property "Value" "100nF 50V X7R"
+		(at 55.88 96.52 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left)))
+	(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(at 55.88 95.25 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(at 55.88 95.25 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Description" "Unpolarized capacitor, small symbol"
+		(at 55.88 95.25 0)
+		(hide yes)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(pin "1"
+		(uuid "eed915c9-134b-447e-a97b-7e3a8e159e3c"))
+	(pin "2"
+		(uuid "cf83aa12-9946-4a19-be80-295de4dac35e"))
+	(instances
+		(project "LKS_Controller"
+			(path "/3332873d-56aa-4624-82e2-fbafcb47101e"
+				(reference "C13")
+				(unit 1))))
+	(property "Manufacturer" "YAGEO"
+		(at 0 0 0)
+		(hide yes)
+		(effects
+			(font
+				(size 1 1))))
+	(property "MPN" "CC0603KRX7R9BB104"
+		(at 0 0 0)
+		(hide yes)
+		(effects
+			(font
+				(size 1 1))))
+	(property "LCSC" "C14663"
+		(at 0 0 0)
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)))))
+	(wire
+		(pts
+			(xy 53.34 91.44) (xy 73.66 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f68c4ae-51b7-4ebe-bfc5-b7a02cb8221a")
+	)
+	(wire
+		(pts
+			(xy 53.34 91.44) (xy 53.34 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb675729-8c13-4671-97ce-e83f4bbc8d24")
+	)
+(junction
+	(at 53.34 91.44)
+	(diameter 0)
+	(color 0 0 0 0)
+	(uuid "ee809626-0a8f-48cd-b8f5-de9926af8fe1"))
+(global_label "-BATT"
+	(shape passive)
+	(at 53.34 97.79 180)
+	(effects
+		(font
+			(size 1 1))
+		(justify right))
+	(uuid "39786d9c-f621-414c-a1ff-efa36b3926bf"))
 )

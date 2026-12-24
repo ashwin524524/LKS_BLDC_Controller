@@ -2609,7 +2609,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify left)))
-	(property "Footprint" "Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm"
+	(property "Footprint" "Custom_footprints:C_Radial_D6.3mm_H11.0mm_P2.50mm"
 		(at 73.3552 55.88 0)
 		(hide yes)
 		(show_name no)
@@ -2694,7 +2694,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Datasheet" "https://www.lcsc.com/product-detail/C72043.html"
+	(property "Datasheet" "https://www.everlighteurope.com/custom/files/datasheets/DSE-0025583.pdf"
 		(at 182.88 53.34 0)
 		(hide yes)
 		(show_name no)
@@ -2702,7 +2702,7 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "Description" "Light emitting diode"
+	(property "Description" "Green indicator LED. Everlight cathode (2) to KiCad pad 1 (K / R22). Anode (1) to pad 2 (A / G_VDD)."
 		(at 182.88 53.34 0)
 		(hide yes)
 		(show_name no)
@@ -2733,13 +2733,13 @@
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "MPN" "19-217/GHC-YR1S2/3T"
+	(property "MPN" "19-217/GHC-YR1S2/6T"
 		(at 182.88 53.34 0)
 		(hide yes)
 		(effects
 			(font
 				(size 1.27 1.27))))
-	(property "LCSC" "C72043"
+	(property "LCSC" "C2986059"
 		(at 182.88 53.34 0)
 		(hide yes)
 		(effects

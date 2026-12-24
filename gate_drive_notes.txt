@@ -50,4 +50,4 @@ https://www.lcsc.com/product-detail/C25744.html
 https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlz44n-datasheet-en.pdf
 https://atta.szlcsc.com/upload/public/pdf/source/20221020/6287CA62AED952FCAC8F703A555C9560.pdf
 
-Ordering quantities and footprint assignments are in gate_drive_bom.csv.
+Ordering quantities and footprint assignments are in esc_lcsc_bom.csv.

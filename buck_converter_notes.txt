@@ -38,7 +38,7 @@ XR0650 footprint follows the manufacturer's drawing: 3.7mm inner land gap,
 8.4mm outer span, 3.5mm land height; two 2.35 x 3.5mm pads at +/-3.025mm.
 C9 footprint matches the selected 12mm height; footprint has no 3D model.
 All ten components have Manufacturer, MPN, and LCSC fields in the schematic
-and purchasing metadata on the board. buck_converter_bom.csv contains links.
+and purchasing metadata on the board. esc_lcsc_bom.csv contains links.
 
 PCB status
 Five footprints changed: U2, R13, L1, D2, C9. Original component centers and
@@ -53,7 +53,7 @@ U3212 manufacturer datasheet V2.2, reference circuit p2 and package p9:
 https://www.hestore.hu/prod_getfile.php?id=15870
 XR0650-101M manufacturer drawing and electrical characteristics:
 https://www.xiangrudz.com/up_pic/XR0650-101M.pdf
-Individual LCSC product links are recorded in buck_converter_bom.csv.
+Individual LCSC product links are recorded in esc_lcsc_bom.csv.
 Availability is a lookup snapshot, not a stock reservation.
 
 Verification

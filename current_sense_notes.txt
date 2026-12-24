@@ -1,6 +1,6 @@
 MCU and current sense update, 2026-10-25
 
-U3 is now project-local Custom:LKS32MC034SF6Q8 (LCSC C19193083).
+U3 is now project-local Custom:LKS32MC034SF6Q8B (LCSC C5279062).
 The QFN thermal pad is numbered 0 in the manufacturer drawing and 41 in
 KiCad's standard QFN-40 footprint. The symbol now uses 41. All ground pins
 7, 13, 17 and 41, AVDD bypass C6 return, and connector J1 pins 4/5 connect
@@ -54,7 +54,7 @@ wire endpoints and battery power declaration. ERC now has 0 errors/0 warnings.
 
 Sources:
 https://atta.szlcsc.com/upload/public/pdf/source/20221020/6287CA62AED952FCAC8F703A555C9560.pdf
-https://www.lcsc.com/product-detail/C19193083.html
+https://www.lcsc.com/product-detail/C5279062.html
 https://www.lcsc.com/product-detail/C2903470.html
 https://www.lcsc.com/product-detail/C22775.html
 https://www.lcsc.com/product-detail/C3909020.html

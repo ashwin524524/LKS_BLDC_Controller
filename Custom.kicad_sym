@@ -1317,4 +1317,510 @@
 					(font
 						(size 1.27 1.27))))))
 	(embedded_fonts no))
+(symbol "LKS32MC034SF6Q8B"
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(in_pos_files yes)
+	(duplicate_pin_numbers_are_jumpers no)
+	(property "Reference" "U"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "LKS32MC034SF6Q8B"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Footprint" "Custom_footprints:QFN40_5x5_EP3.6_ThermalVias_0.3mm"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C5279062.pdf"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Description" "Cortex-M0 with three-phase gate driver, internal bootstrap diodes and two current-sense PGAs. EP datasheet 0 maps to footprint pad 41."
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "LKS32MC034SF6Q8B_1_0"
+		(rectangle
+			(start -58.42 25.4)
+			(end 50.8 -27.94)
+			(stroke
+				(width 0.0254)
+				(type solid)
+				(color 128 0 0 1))
+			(fill
+				(type background)))
+		(pin power_in line
+			(at 0 -35.56 90)
+			(length 7.62)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "41"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 22.86 0)
+			(length 7.62)
+			(name "HALL_IN0/UART0_RXD/TIM0_CH0/CMP1_IP1/P1.7"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "1"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 20.32 0)
+			(length 7.62)
+			(name "SWDAT/ADC_CH9/P1.9"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "2"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 17.78 0)
+			(length 7.62)
+			(name "MCPWM_BKIN0/UART0_RXD/ADC_CH10/REF/LDO15/DAC_OUT/P0.0"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "3"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 15.24 0)
+			(length 7.62)
+			(name "SPI_DI/RSTN/P0.2"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "4"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 12.7 0)
+			(length 7.62)
+			(name "OPA0_IP_B/P0.1"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "5"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 10.16 0)
+			(length 7.62)
+			(name "OPA0_IN_B/P0.3"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "6"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at -66.04 7.62 0)
+			(length 7.62)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "7"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_out line
+			(at -66.04 5.08 0)
+			(length 7.62)
+			(name "AVDD"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "8"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 2.54 0)
+			(length 7.62)
+			(name "HALL_IN0/UART0_RXD/SPI_CS/SCL/TIM1_CH0/ADC_CH1/CMP0_IP2/P0.4"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "9"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 0 0)
+			(length 7.62)
+			(name "HALL_IN1/UART0_TXD/SDA/TIM1_CH1/ADC_CH2/CMP0_IP1/P0.5"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "10"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 -2.54 0)
+			(length 7.62)
+			(name "HALL_IN2/ADC_CH3/CMP0_IP0/P0.6"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "11"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 -5.08 0)
+			(length 7.62)
+			(name "ADC_CH4/CMP0_IP3/P0.8"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "12"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at -66.04 -7.62 0)
+			(length 7.62)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "13"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 -10.16 0)
+			(length 7.62)
+			(name "UART0_RXD/SPI_DO/SDA/TIM0_CH1/ADC_CH6/P0.9"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "14"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at -66.04 -12.7 0)
+			(length 7.62)
+			(name "UART0_TXD/SCL/TIM0_CH1/ADC_CH5/OPAx_OUT/P0.7"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "15"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at -66.04 -15.24 0)
+			(length 7.62)
+			(name "VCCLDO"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "16"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at -66.04 -17.78 0)
+			(length 7.62)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "17"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin output line
+			(at -66.04 -20.32 0)
+			(length 7.62)
+			(name "LO3"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "18"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin output line
+			(at -66.04 -22.86 0)
+			(length 7.62)
+			(name "LO2"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "19"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin output line
+			(at -66.04 -25.4 0)
+			(length 7.62)
+			(name "LO1"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "20"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin passive line
+			(at 58.42 22.86 180)
+			(length 7.62)
+			(name "VS1"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "21"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin output line
+			(at 58.42 20.32 180)
+			(length 7.62)
+			(name "HO1"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "22"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at 58.42 17.78 180)
+			(length 7.62)
+			(name "VB1"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "23"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin passive line
+			(at 58.42 15.24 180)
+			(length 7.62)
+			(name "VS2"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "24"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin output line
+			(at 58.42 12.7 180)
+			(length 7.62)
+			(name "HO2"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "25"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at 58.42 10.16 180)
+			(length 7.62)
+			(name "VB2"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "26"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at 58.42 7.62 180)
+			(length 7.62)
+			(name "VCC"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "27"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin passive line
+			(at 58.42 5.08 180)
+			(length 7.62)
+			(name "VS3"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "28"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin output line
+			(at 58.42 2.54 180)
+			(length 7.62)
+			(name "HO3"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "29"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin power_in line
+			(at 58.42 0 180)
+			(length 7.62)
+			(name "VB3"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "30"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin input line
+			(at 58.42 -2.54 180)
+			(length 7.62)
+			(name "OPA0_IP/P1.1"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "31"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin input line
+			(at 58.42 -5.08 180)
+			(length 7.62)
+			(name "OPA0_IN/P1.2"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "32"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin input line
+			(at 58.42 -7.62 180)
+			(length 7.62)
+			(name "OPA1_IN/ADC_CH8/CMP1_IP0/P1.5"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "33"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin input line
+			(at 58.42 -10.16 180)
+			(length 7.62)
+			(name "OPA1_IP/P1.3"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "34"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at 58.42 -12.7 180)
+			(length 7.62)
+			(name "SPI_CS/TIM0_CH1/P1.4"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "35"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin no_connect line
+			(at 58.42 -15.24 180)
+			(length 7.62)
+			(name "NC"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "36"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin no_connect line
+			(at 58.42 -17.78 180)
+			(length 7.62)
+			(name "NC"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "37"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin no_connect line
+			(at 58.42 -20.32 180)
+			(length 7.62)
+			(name "NC"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "38"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at 58.42 -22.86 180)
+			(length 7.62)
+			(name "SWCLK/HALL_IN2/CMP1_IP3/P1.8"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "39"
+				(effects
+					(font
+						(size 1.27 1.27)))))
+		(pin bidirectional line
+			(at 58.42 -25.4 180)
+			(length 7.62)
+			(name "HALL_IN1/ADC_CH7/CMP1_IP2/P1.6"
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(number "40"
+				(effects
+					(font
+						(size 1.27 1.27))))))
+	(embedded_fonts no))
 )
